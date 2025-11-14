@@ -1,0 +1,124 @@
+     #Dish{
+         text-align:center;
+         text-shadow: 5px 5px #895129;
+         color:#D4AF37;
+         font-size:50px;
+         background-color:#0B0B45;
+     }
+     .description{
+         text-align: center;
+         font-size: 30px;
+         color:#D4AF37;
+         text-shadow:5px 3px 5px #D4AF37;
+     }
+     #list{
+         text-align:center;
+         text-shadow: 5px 5px #895129;
+         color:#D4AF37;
+         font-size:50px;
+         background-color:#0B0B45;
+     }
+     .box{
+       height:400px;
+       width:300px;
+       box-shadow: 0px 0px 0px 3px powderblue;
+       margin: auto;
+       
+       
+     }
+     h1{
+       text-align:center;
+       text-shadow: 5px 5px #895129;
+       color:#D4AF37;
+       font-size: 50px;
+       
+     }
+     .tofu{
+         text-align: center;
+         font-size: 30px;
+         color:#D4AF37;
+         text-shadow:5px 3px 5px #D4AF37;
+     }
+     .panhua{
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      width: 100%;
+     }
+     h2{
+       text-align:center;
+       text-shadow: 5px 5px #895129;
+       color:#D4AF37;
+       font-size: 50px;
+     }
+       .skewers{
+         text-align: center;
+         font-size: 30px;
+         color:#D4AF37;
+         text-shadow:5px 3px 5px #D4AF37;
+     }
+      .box2{
+       height:400px;
+       width:300px;
+       box-shadow: 0px 0px 0px 3px powderblue;
+       margin: auto;
+      }
+     h3{
+       text-align:center;
+       text-shadow: 5px 5px #895129;
+       color:#D4AF37;
+       font-size: 50px;
+     }
+       .flatbread{
+         text-align: center;
+         font-size: 30px;
+         color:#D4AF37;
+         text-shadow:5px 3px 5px #D4AF37;
+     }
+      .box3{
+       height:400px;
+       width:300px;
+       box-shadow: 0px 0px 0px 3px powderblue;
+       margin: auto;
+      }
+      h4{
+       text-align:center;
+       text-shadow: 5px 5px #895129;
+       color:#D4AF37;
+       font-size: 50px;
+     }
+       .salad{
+         text-align: center;
+         font-size: 30px;
+         color:#D4AF37;
+         text-shadow:5px 3px 5px #D4AF37;
+     }
+      .box4{
+       height:400px;
+       width:300px;
+       box-shadow: 0px 0px 0px 3px powderblue;
+       margin: auto;
+      }
+       h5{
+       text-align:center;
+       text-shadow: 5px 5px #895129;
+       color:#D4AF37;
+       font-size: 50px;
+     }
+       .chicken{
+         text-align: center;
+         font-size: 30px;
+         color:#D4AF37;
+         text-shadow:5px 3px 5px #D4AF37;
+     }
+      .box5{
+       height:400px;
+       width:300px;
+       box-shadow: 0px 0px 0px 3px powderblue;
+       margin: auto;
+      }
+      h6{
+       text-align:center;
+       text-shadow: 5px 5px #895129;
+       color:#D4AF37;
+       font-size: 100px;
